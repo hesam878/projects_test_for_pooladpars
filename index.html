@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20262D">
+  <meta name="description" content="بازار هوشمند صنعت ساختمان؛ مقایسه قیمت مصالح، ارتباط با تأمین‌کنندگان و یافتن استادکاران">
+  <title>بازار ساختمان | مصالح، تأمین‌کنندگان و استادکاران</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline">بازار هوشمند صنعت ساختمان در شیراز <span>•</span> نسخه نمایشی اولیه</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="صفحه اصلی">
+      <span class="brand-mark" aria-hidden="true"><i></i><b></b></span>
+      <span class="brand-copy"><strong>بازار ساختمان</strong><small>بازار هوشمند صنعت ساختمان</small></span>
+    </a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="باز کردن منو">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#categories">دسته‌بندی‌ها</a>
+      <a href="#products">مصالح و قیمت‌ها</a>
+      <a href="#craftspeople">استادکاران</a>
+      <a href="#how">راهنمای استفاده</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn btn-ghost" data-open-modal="loginModal">ورود</button>
+      <button class="btn btn-primary" data-open-modal="joinModal">ثبت‌نام رایگان</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-shape shape-one"></div><div class="hero-shape shape-two"></div>
+      <div class="hero-content">
+        <span class="eyebrow"><span class="pulse"></span> بازار تخصصی ساختمان در شیراز</span>
+        <h1>برای ساختن،<br><em>هوشمندانه‌تر</em> انتخاب کن.</h1>
+        <p>قیمت مصالح را مقایسه کن، تأمین‌کننده مناسب را پیدا کن و برای پروژه‌ات استادکار حرفه‌ای انتخاب کن؛ همه در یک پلتفرم.</p>
+        <form class="search-box" id="searchForm">
+          <span class="search-icon">⌕</span>
+          <input id="mainSearch" type="search" placeholder="مثلاً میلگرد، سیمان، کاشی‌کار..." aria-label="جست‌وجوی کالا یا خدمت">
+          <button class="btn btn-primary" type="submit">جست‌وجو</button>
+        </form>
+        <div class="hero-meta"><span>✓ مقایسه پیشنهادها</span><span>✓ ارتباط مستقیم</span><span>✓ تأمین و خدمات</span></div>
+      </div>
+      <div class="hero-visual" aria-label="تصویر مفهومی صنعت ساختمان">
+        <div class="visual-card card-top"><span class="visual-icon">▥</span><div><b>مقایسه قیمت</b><small>چند تأمین‌کننده، یک انتخاب</small></div><strong>↗</strong></div>
+        <div class="visual-grid">
+          <div class="grid-block dark-block"><span>STEEL</span><b>بازار<br>مصالح</b><i>01</i></div>
+          <div class="grid-block orange-block"><span>BUILD</span><b>شبکه<br>متخصصان</b><i>02</i></div>
+          <div class="grid-block light-block"><span>CONNECT</span><b>اتصال<br>هوشمند</b><i>03</i></div>
+        </div>
+        <div class="visual-card card-bottom"><span class="avatar-stack"><i>م</i><i>ع</i><i>ح</i></span><div><b>فروشندگان و استادکاران</b><small>در یک بازار تخصصی</small></div></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><b>یک نقطه شروع</b><span>برای خرید و اجرای پروژه</span></div>
+      <div><b>اطلاعات شفاف‌تر</b><span>قیمت، مشخصات و زمان به‌روزرسانی</span></div>
+      <div><b>انتخاب آگاهانه</b><span>مقایسه و ارتباط با عرضه‌کننده</span></div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-heading"><div><span class="section-kicker">بازار را کشف کن</span><h2>از کجا شروع می‌کنی؟</h2><p>دسته موردنظرت را انتخاب کن و گزینه‌های موجود را ببین.</p></div><a class="text-link" href="#products">مشاهده همه دسته‌ها ←</a></div>
+      <div class="category-grid">
+        <button class="category-card active" data-category="همه"><span class="cat-symbol">▦</span><b>همه موارد</b><small>نمای کلی بازار</small></button>
+        <button class="category-card" data-category="آهن‌آلات"><span class="cat-symbol">⌁</span><b>آهن‌آلات</b><small>میلگرد، تیرآهن، پروفیل</small></button>
+        <button class="category-card" data-category="مصالح"><span class="cat-symbol">▧</span><b>مصالح ساختمانی</b><small>سیمان، بلوک، گچ</small></button>
+        <button class="category-card" data-category="تأسیسات"><span class="cat-symbol">⌇</span><b>تأسیسات</b><small>لوله، اتصالات و تجهیزات</small></button>
+        <button class="category-card" data-category="درب و پنجره"><span class="cat-symbol">▣</span><b>درب و پنجره</b><small>آلومینیوم، UPVC و...</small></button>
+        <button class="category-card" data-category="سنگ و سرامیک"><span class="cat-symbol">▤</span><b>سنگ و سرامیک</b><small>نما، کف و دیوار</small></button>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading"><div><span class="section-kicker">انتخاب و مقایسه</span><h2>مصالح و پیشنهادهای بازار</h2><p>نمونه اطلاعات نمایشی؛ قیمت‌ها واقعی و قابل استناد نیستند.</p></div><div class="product-tools"><select id="sortSelect" aria-label="مرتب‌سازی"><option value="default">مرتب‌سازی پیش‌فرض</option><option value="low">قیمت: کم به زیاد</option><option value="high">قیمت: زیاد به کم</option></select><button class="btn btn-outline" id="compareButton">مقایسه انتخاب‌ها <span id="compareCount">۰</span></button></div></div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>موردی پیدا نشد. عبارت دیگری جست‌وجو کن.</div>
+    </section>
+
+    <section class="quote-banner">
+      <div><span class="section-kicker light-kicker">درخواست خرید پروژه‌ای</span><h2>برای خرید عمده،<br>وقتت را صرف تماس‌های متعدد نکن.</h2><p>مشخصات سفارش را ثبت کن تا درخواستت برای تأمین‌کنندگان مرتبط ارسال شود.</p></div>
+      <button class="btn btn-light" data-open-modal="requestModal">ثبت درخواست تأمین <span>←</span></button>
+      <div class="banner-mark">B</div>
+    </section>
+
+    <section class="section crafts-section" id="craftspeople">
+      <div class="section-heading"><div><span class="section-kicker">نیروی متخصص پروژه</span><h2>استادکار مناسب را پیدا کن</h2><p>نمونه‌ای از پروفایل خدمات؛ سوابق و مهارت‌ها باید پیش از انتشار بررسی شوند.</p></div><a class="text-link" href="#join">معرفی تخصص خودت ←</a></div>
+      <div class="craft-grid">
+        <article class="craft-card"><div class="craft-avatar orange-avatar">آ</div><div class="craft-info"><span class="verified">● پروفایل نمونه</span><h3>تیم آرماتوربندی</h3><p>آرماتوربندی و اجرای فونداسیون</p><div class="craft-meta"><span>شیراز</span><span>نمونه‌کار قابل ثبت</span></div></div><button class="round-arrow" aria-label="مشاهده جزئیات" data-craft="تیم آرماتوربندی">←</button></article>
+        <article class="craft-card"><div class="craft-avatar gray-avatar">ک</div><div class="craft-info"><span class="verified">● پروفایل نمونه</span><h3>استادکار کاشی و سرامیک</h3><p>اجرای کف، دیوار و سرویس‌ها</p><div class="craft-meta"><span>شیراز</span><span>نمونه‌کار قابل ثبت</span></div></div><button class="round-arrow" aria-label="مشاهده جزئیات" data-craft="استادکار کاشی و سرامیک">←</button></article>
+        <article class="craft-card"><div class="craft-avatar dark-avatar">ن</div><div class="craft-info"><span class="verified">● پروفایل نمونه</span><h3>گروه نمای ساختمان</h3><p>اجرای سنگ و نمای خشک</p><div class="craft-meta"><span>شیراز</span><span>نمونه‌کار قابل ثبت</span></div></div><button class="round-arrow" aria-label="مشاهده جزئیات" data-craft="گروه نمای ساختمان">←</button></article>
+      </div>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="section section-inner">
+        <div class="section-heading"><div><span class="section-kicker">ساده و روشن</span><h2>روش کار پلتفرم</h2><p>از جست‌وجو تا ارتباط با تأمین‌کننده یا متخصص.</p></div></div>
+        <div class="steps">
+          <div class="step"><span>۰۱</span><b>جست‌وجو یا ثبت درخواست</b><p>کالا، خدمت یا نیاز پروژه را مشخص کن.</p></div>
+          <div class="step"><span>۰۲</span><b>مقایسه گزینه‌ها</b><p>مشخصات و پیشنهادهای دریافتی را بررسی کن.</p></div>
+          <div class="step"><span>۰۳</span><b>ارتباط و توافق</b><p>با فروشنده یا متخصص وارد مذاکره شو.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="join-section section" id="join">
+      <div><span class="section-kicker">به شبکه ما بپیوند</span><h2>فروشنده یا متخصص ساختمانی هستی؟</h2><p>پروفایل کسب‌وکار یا تخصصت را بساز و در معرض دید مشتریان قرار بگیر.</p></div>
+      <div class="join-actions"><button class="btn btn-primary" data-open-modal="joinModal">ثبت‌نام فروشنده / استادکار</button><small>ثبت‌نام در نسخه نمایشی به سرور متصل نیست.</small></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-brand"><a class="brand brand-light" href="#"><span class="brand-mark"><i></i><b></b></span><span class="brand-copy"><strong>بازار ساختمان</strong><small>بازار هوشمند صنعت ساختمان</small></span></a><p>بستری برای دسترسی بهتر به مصالح، تأمین‌کنندگان و متخصصان صنعت ساختمان.</p></div>
+      <div><b>دسترسی سریع</b><a href="#categories">دسته‌بندی‌ها</a><a href="#products">مصالح و قیمت‌ها</a><a href="#craftspeople">استادکاران</a></div>
+      <div><b>همکاری با ما</b><a href="#join">عضویت فروشندگان</a><a href="#join">معرفی استادکاران</a><a href="#how">راهنمای استفاده</a></div>
+      <div><b>ارتباط</b><span>شیراز، ایران</span><span>اطلاعات تماس پس از راه‌اندازی درج می‌شود.</span></div>
+    </div>
+    <div class="footer-bottom"><span>© تمامی حقوق برای پلتفرم محفوظ است.</span><span>نسخه نمایشی MVP — اطلاعات و قیمت‌ها نمونه هستند.</span></div>
+  </footer>
+
+  <div class="modal" id="loginModal" aria-hidden="true"><div class="modal-backdrop" data-close-modal></div><div class="modal-panel"><button class="modal-close" data-close-modal>×</button><span class="section-kicker">خوش آمدی</span><h2>ورود به حساب</h2><form class="demo-form"><label>شماره موبایل<input required type="tel" placeholder="۰۹۱۲۱۲۳۴۵۶۷"></label><button class="btn btn-primary" type="submit">ادامه</button><small>این فرم در نسخه نمایشی فقط ظاهر رابط را نشان می‌دهد.</small></form></div></div>
+  <div class="modal" id="joinModal" aria-hidden="true"><div class="modal-backdrop" data-close-modal></div><div class="modal-panel"><button class="modal-close" data-close-modal>×</button><span class="section-kicker">عضویت در بازار</span><h2>شروع همکاری</h2><form class="demo-form"><label>نام و نام خانوادگی<input required placeholder="نام شما"></label><label>نوع عضویت<select required><option value="">انتخاب کنید</option><option>فروشنده / تأمین‌کننده</option><option>استادکار / پیمانکار</option><option>خریدار / سازنده</option></select></label><label>شماره تماس<input required type="tel" placeholder="شماره موبایل"></label><button class="btn btn-primary" type="submit">ثبت درخواست عضویت</button></form></div></div>
+  <div class="modal" id="requestModal" aria-hidden="true"><div class="modal-backdrop" data-close-modal></div><div class="modal-panel"><button class="modal-close" data-close-modal>×</button><span class="section-kicker">تأمین پروژه</span><h2>ثبت درخواست خرید</h2><form class="demo-form"><label>کالا یا خدمت موردنیاز<input required placeholder="مثلاً میلگرد ۱۶"></label><label>مقدار موردنیاز<input required placeholder="مثلاً ۲۰ تن"></label><label>محل تحویل<input required placeholder="مثلاً شیراز، شهرک ..."></label><label>توضیحات<textarea rows="3" placeholder="مشخصات فنی، زمان موردنظر و..."></textarea></label><button class="btn btn-primary" type="submit">ثبت درخواست</button></form></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
